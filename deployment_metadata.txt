@@ -1,0 +1,7 @@
+Project: AI Eye Analyzer
+Architecture: MobileNetV2
+Input: 224x224x3
+Classes: cataract, diabetic_retinopathy, glaucoma, normal
+Training Epochs: 20
+Best Validation Accuracy: 82.86%
+Test Accuracy: 85.53%
